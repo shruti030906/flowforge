@@ -79,7 +79,7 @@ pre{white-space:pre-wrap}
 }
 .dark :is(nav,header,.bar,small,p,.bar button,.add){color:var(--muted)}
 .dark :is(strong,header input,.border,footer,.fields,input,select,textarea){color:#eef0fa}
-.dark :is(button,input,select,textarea,.bar,footer,dialog){background:var(--panel)}
+.dark :is(button,input,select,textarea,.bar,h3,footer,dialog){background:var(--panel)}
 .dark :is(input:not(header input),select,textarea,.card,.link button){background:var(--surface);border-color:#41465e}
 .dark section{background:radial-gradient(#32364b 1px,transparent 1px) 0 0/18px 18px,#10121c}
 .dark .link{background-image:linear-gradient(#545972,#545972)}
