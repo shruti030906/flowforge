@@ -1,0 +1,24 @@
+{
+  "name": "relay-studio",
+  "version": "1.0.0",
+  "description": "Visual workflow automation with form, webhook and schedule triggers",
+  "main": "server.mjs",
+  "scripts": {
+    "test": "node --test test.mjs",
+    "start": "node server.mjs",
+    "build": "vite build"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "bullmq": "^6.9.1",
+    "express": "^5.3.0",
+    "lucide-react": "^1.96.0",
+    "mongodb": "^8.0.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "vite": "^8.4.6"
+  }
+}
